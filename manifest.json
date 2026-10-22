@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Media Plus",
+  "version": "2.0.2",
+  "description": "投稿の余白に出るホバー拡大ボタン、カルーセルの表示領域内に収まるホバー式動画シークバー、高解像度写真・保存・動画全画面。",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.instagram.com/*",
+        "https://instagram.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "downloads"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
