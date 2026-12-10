@@ -1,0 +1,14 @@
+# パッケージ・ビルド成果物
+*.zip
+*.crx
+dist/
+node_modules/
+
+# 署名鍵・シークレット（コミットしない）
+*.pem
+*.key
+.env
+.env.*
+
+# OS
+.DS_Store
